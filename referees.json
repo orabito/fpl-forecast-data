@@ -1,4 +1,14 @@
 {
- "updated_at": "2026-11-29T02:04:19Z",
- "referees": []
+ "updated_at": "2026-11-29T11:55:50Z",
+ "referees": [
+  {
+   "home": "Everton FC",
+   "home_tla": "EVE",
+   "away": "Liverpool FC",
+   "away_tla": "LIV",
+   "kickoff": "2026-11-29T12:00:00Z",
+   "referee": "Michael Oliver",
+   "source": "football-data.org"
+  }
+ ]
 }
