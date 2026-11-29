@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T11:55:50Z",
+ "updated_at": "2026-11-29T20:30:17Z",
  "referees": [
   {
    "home": "Everton FC",
@@ -8,6 +8,51 @@
    "away_tla": "LIV",
    "kickoff": "2026-11-29T12:00:00Z",
    "referee": "Michael Oliver",
+   "source": "football-data.org"
+  },
+  {
+   "home": "Fulham FC",
+   "home_tla": "FUL",
+   "away": "AFC Bournemouth",
+   "away_tla": "BOU",
+   "kickoff": "2026-11-29T14:05:00Z",
+   "referee": "Stuart Attwell",
+   "source": "football-data.org"
+  },
+  {
+   "home": "Brighton & Hove Albion FC",
+   "home_tla": "BHA",
+   "away": "Newcastle United FC",
+   "away_tla": "NEW",
+   "kickoff": "2026-11-29T14:05:00Z",
+   "referee": "Simon Hooper",
+   "source": "football-data.org"
+  },
+  {
+   "home": "Sunderland AFC",
+   "home_tla": "SUN",
+   "away": "Tottenham Hotspur FC",
+   "away_tla": "TOT",
+   "kickoff": "2026-11-29T14:05:00Z",
+   "referee": "Peter Bankes",
+   "source": "football-data.org"
+  },
+  {
+   "home": "Crystal Palace FC",
+   "home_tla": "CRY",
+   "away": "Hull City AFC",
+   "away_tla": "HUL",
+   "kickoff": "2026-11-29T14:05:00Z",
+   "referee": "Jarred Gillett",
+   "source": "football-data.org"
+  },
+  {
+   "home": "Arsenal FC",
+   "home_tla": "ARS",
+   "away": "Manchester City FC",
+   "away_tla": "MCI",
+   "kickoff": "2026-11-29T16:30:00Z",
+   "referee": "John Brooks",
    "source": "football-data.org"
   }
  ]
