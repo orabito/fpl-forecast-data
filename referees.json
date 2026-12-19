@@ -1,51 +1,6 @@
 {
- "updated_at": "2026-12-19T12:04:51Z",
+ "updated_at": "2026-12-19T17:03:08Z",
  "referees": [
-  {
-   "home": "Chelsea FC",
-   "home_tla": "CHE",
-   "away": "Liverpool FC",
-   "away_tla": "LIV",
-   "kickoff": "2026-12-05T12:30:00Z",
-   "referee": "Simon Hooper",
-   "source": "football-data.org"
-  },
-  {
-   "home": "Manchester United FC",
-   "home_tla": "MUN",
-   "away": "Coventry City FC",
-   "away_tla": "COV",
-   "kickoff": "2026-12-05T15:00:00Z",
-   "referee": "Andy Madley",
-   "source": "football-data.org"
-  },
-  {
-   "home": "Leeds United FC",
-   "home_tla": "LEE",
-   "away": "Ipswich Town FC",
-   "away_tla": "IPS",
-   "kickoff": "2026-12-05T15:00:00Z",
-   "referee": "Joshua Smith",
-   "source": "football-data.org"
-  },
-  {
-   "home": "AFC Bournemouth",
-   "home_tla": "BOU",
-   "away": "Hull City AFC",
-   "away_tla": "HUL",
-   "kickoff": "2026-12-05T15:00:00Z",
-   "referee": "John Brooks",
-   "source": "football-data.org"
-  },
-  {
-   "home": "Aston Villa FC",
-   "home_tla": "AVL",
-   "away": "Crystal Palace FC",
-   "away_tla": "CRY",
-   "kickoff": "2026-12-05T15:00:00Z",
-   "referee": "Stuart Attwell",
-   "source": "football-data.org"
-  },
   {
    "home": "Nottingham Forest FC",
    "home_tla": "NOT",
@@ -107,6 +62,15 @@
    "away_tla": "NEW",
    "kickoff": "2026-12-19T12:30:00Z",
    "referee": "Thomas Bramall",
+   "source": "football-data.org"
+  },
+  {
+   "home": "Liverpool FC",
+   "home_tla": "LIV",
+   "away": "Tottenham Hotspur FC",
+   "away_tla": "TOT",
+   "kickoff": "2026-12-19T17:30:00Z",
+   "referee": "Chris Kavanagh",
    "source": "football-data.org"
   }
  ]
