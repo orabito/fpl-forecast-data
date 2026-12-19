@@ -1,24 +1,6 @@
 {
- "updated_at": "2026-12-19T17:03:08Z",
+ "updated_at": "2026-12-19T21:16:42Z",
  "referees": [
-  {
-   "home": "Nottingham Forest FC",
-   "home_tla": "NOT",
-   "away": "Brighton & Hove Albion FC",
-   "away_tla": "BHA",
-   "kickoff": "2026-12-05T17:30:00Z",
-   "referee": "Chris Kavanagh",
-   "source": "football-data.org"
-  },
-  {
-   "home": "Brentford FC",
-   "home_tla": "BRE",
-   "away": "Manchester City FC",
-   "away_tla": "MCI",
-   "kickoff": "2026-12-05T20:00:00Z",
-   "referee": "Jarred Gillett",
-   "source": "football-data.org"
-  },
   {
    "home": "Newcastle United FC",
    "home_tla": "NEW",
@@ -62,6 +44,33 @@
    "away_tla": "NEW",
    "kickoff": "2026-12-19T12:30:00Z",
    "referee": "Thomas Bramall",
+   "source": "football-data.org"
+  },
+  {
+   "home": "Leeds United FC",
+   "home_tla": "LEE",
+   "away": "Fulham FC",
+   "away_tla": "FUL",
+   "kickoff": "2026-12-19T15:00:00Z",
+   "referee": "Peter Bankes",
+   "source": "football-data.org"
+  },
+  {
+   "home": "Manchester City FC",
+   "home_tla": "MCI",
+   "away": "Hull City AFC",
+   "away_tla": "HUL",
+   "kickoff": "2026-12-19T15:00:00Z",
+   "referee": "Simon Hooper",
+   "source": "football-data.org"
+  },
+  {
+   "home": "AFC Bournemouth",
+   "home_tla": "BOU",
+   "away": "Coventry City FC",
+   "away_tla": "COV",
+   "kickoff": "2026-12-19T15:00:00Z",
+   "referee": "Craig Pawson",
    "source": "football-data.org"
   },
   {
