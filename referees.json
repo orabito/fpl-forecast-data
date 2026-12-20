@@ -1,33 +1,6 @@
 {
- "updated_at": "2026-12-20T12:14:06Z",
+ "updated_at": "2026-12-20T17:22:46Z",
  "referees": [
-  {
-   "home": "Newcastle United FC",
-   "home_tla": "NEW",
-   "away": "Sunderland AFC",
-   "away_tla": "SUN",
-   "kickoff": "2026-12-06T14:00:00Z",
-   "referee": "Paul Tierney",
-   "source": "football-data.org"
-  },
-  {
-   "home": "Everton FC",
-   "home_tla": "EVE",
-   "away": "Fulham FC",
-   "away_tla": "FUL",
-   "kickoff": "2026-12-06T14:00:00Z",
-   "referee": "Sam Barrott",
-   "source": "football-data.org"
-  },
-  {
-   "home": "Tottenham Hotspur FC",
-   "home_tla": "TOT",
-   "away": "Arsenal FC",
-   "away_tla": "ARS",
-   "kickoff": "2026-12-06T16:30:00Z",
-   "referee": "Michael Oliver",
-   "source": "football-data.org"
-  },
   {
    "home": "Hull City AFC",
    "home_tla": "HUL",
