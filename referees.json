@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T04:58:55Z",
+ "updated_at": "2026-12-20T12:14:06Z",
  "referees": [
   {
    "home": "Newcastle United FC",
@@ -80,6 +80,33 @@
    "away_tla": "TOT",
    "kickoff": "2026-12-19T17:30:00Z",
    "referee": "Chris Kavanagh",
+   "source": "football-data.org"
+  },
+  {
+   "home": "Brighton & Hove Albion FC",
+   "home_tla": "BHA",
+   "away": "Ipswich Town FC",
+   "away_tla": "IPS",
+   "kickoff": "2026-12-20T14:00:00Z",
+   "referee": "Adam Herczeg",
+   "source": "football-data.org"
+  },
+  {
+   "home": "Nottingham Forest FC",
+   "home_tla": "NOT",
+   "away": "Everton FC",
+   "away_tla": "EVE",
+   "kickoff": "2026-12-20T14:00:00Z",
+   "referee": "Sam Barrott",
+   "source": "football-data.org"
+  },
+  {
+   "home": "Sunderland AFC",
+   "home_tla": "SUN",
+   "away": "Crystal Palace FC",
+   "away_tla": "CRY",
+   "kickoff": "2026-12-20T14:00:00Z",
+   "referee": "Andy Madley",
    "source": "football-data.org"
   }
  ]
