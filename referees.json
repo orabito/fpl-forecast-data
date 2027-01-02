@@ -1,15 +1,6 @@
 {
- "updated_at": "2027-01-02T06:10:59Z",
+ "updated_at": "2027-01-02T13:44:06Z",
  "referees": [
-  {
-   "home": "Brentford FC",
-   "home_tla": "BRE",
-   "away": "Newcastle United FC",
-   "away_tla": "NEW",
-   "kickoff": "2026-12-19T12:30:00Z",
-   "referee": "Thomas Bramall",
-   "source": "football-data.org"
-  },
   {
    "home": "Leeds United FC",
    "home_tla": "LEE",
@@ -80,6 +71,51 @@
    "away_tla": "CHE",
    "kickoff": "2026-12-27T14:00:00Z",
    "referee": "Farai Hallam",
+   "source": "football-data.org"
+  },
+  {
+   "home": "Brentford FC",
+   "home_tla": "BRE",
+   "away": "Crystal Palace FC",
+   "away_tla": "CRY",
+   "kickoff": "2027-01-02T15:00:00Z",
+   "referee": "Lewis Smith",
+   "source": "football-data.org"
+  },
+  {
+   "home": "Arsenal FC",
+   "home_tla": "ARS",
+   "away": "Ipswich Town FC",
+   "away_tla": "IPS",
+   "kickoff": "2027-01-02T15:00:00Z",
+   "referee": "Robert Jones",
+   "source": "football-data.org"
+  },
+  {
+   "home": "Sunderland AFC",
+   "home_tla": "SUN",
+   "away": "Hull City AFC",
+   "away_tla": "HUL",
+   "kickoff": "2027-01-02T15:00:00Z",
+   "referee": "Sam Barrott",
+   "source": "football-data.org"
+  },
+  {
+   "home": "Liverpool FC",
+   "home_tla": "LIV",
+   "away": "Coventry City FC",
+   "away_tla": "COV",
+   "kickoff": "2027-01-02T15:00:00Z",
+   "referee": "Tony Harrington",
+   "source": "football-data.org"
+  },
+  {
+   "home": "Nottingham Forest FC",
+   "home_tla": "NOT",
+   "away": "Fulham FC",
+   "away_tla": "FUL",
+   "kickoff": "2027-01-02T15:00:00Z",
+   "referee": "Jarred Gillett",
    "source": "football-data.org"
   }
  ]
