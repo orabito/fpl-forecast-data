@@ -1,42 +1,6 @@
 {
- "updated_at": "2027-01-02T13:44:06Z",
+ "updated_at": "2027-01-02T19:59:30Z",
  "referees": [
-  {
-   "home": "Leeds United FC",
-   "home_tla": "LEE",
-   "away": "Fulham FC",
-   "away_tla": "FUL",
-   "kickoff": "2026-12-19T15:00:00Z",
-   "referee": "Peter Bankes",
-   "source": "football-data.org"
-  },
-  {
-   "home": "Manchester City FC",
-   "home_tla": "MCI",
-   "away": "Hull City AFC",
-   "away_tla": "HUL",
-   "kickoff": "2026-12-19T15:00:00Z",
-   "referee": "Simon Hooper",
-   "source": "football-data.org"
-  },
-  {
-   "home": "AFC Bournemouth",
-   "home_tla": "BOU",
-   "away": "Coventry City FC",
-   "away_tla": "COV",
-   "kickoff": "2026-12-19T15:00:00Z",
-   "referee": "Craig Pawson",
-   "source": "football-data.org"
-  },
-  {
-   "home": "Liverpool FC",
-   "home_tla": "LIV",
-   "away": "Tottenham Hotspur FC",
-   "away_tla": "TOT",
-   "kickoff": "2026-12-19T17:30:00Z",
-   "referee": "Chris Kavanagh",
-   "source": "football-data.org"
-  },
   {
    "home": "Brighton & Hove Albion FC",
    "home_tla": "BHA",
